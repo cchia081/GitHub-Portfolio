@@ -1,1 +1,188 @@
+Index
+ · HTML
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christian Chiang | Portfolio</title>
+<style>
+  :root {
+    --bg: #1f2022;          /* light black */
+    --surface: #2b2d30;     /* charcoal */
+    --line: #3d4044;
+    --text: #ececea;
+    --muted: #b0b2b5;
+    --accent: #d9d6cf;
+  }
+ 
+  * { box-sizing: border-box; }
+ 
+  html { scroll-behavior: smooth; }
+ 
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+  }
+ 
+  main {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 4rem;
+  }
+ 
+  h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 0;
+  }
+ 
+  h1 {
+    font-size: clamp(2.6rem, 8vw, 4.2rem);
+    letter-spacing: -0.02em;
+  }
+ 
+  h2 {
+    font-size: 1.75rem;
+    margin-bottom: 1.25rem;
+  }
+ 
+  h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.4rem;
+  }
+ 
+  p { margin: 0 0 1rem; max-width: 38rem; }
+ 
+  header { padding-bottom: 3rem; }
+ 
+  .bio { color: var(--muted); font-size: 1.15rem; margin-top: 1.5rem; }
+ 
+  section {
+    padding: 3rem 0 0;
+    border-top: 1px solid var(--line);
+    margin-top: 3rem;
+  }
+ 
+  /* Final project */
+  .project {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 2rem;
+  }
+ 
+  .project p:last-child { margin-bottom: 0; }
+ 
+  /* Stacked "laser-cut layers" motif */
+  .layers {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: 1.75rem;
+  }
+  .layers span {
+    display: block;
+    height: 10px;
+    background: var(--accent);
+    border-radius: 2px;
+  }
+  .layers span:nth-child(1) { width: 100%; opacity: 0.95; }
+  .layers span:nth-child(2) { width: 82%;  opacity: 0.7; }
+  .layers span:nth-child(3) { width: 64%;  opacity: 0.5; }
+  .layers span:nth-child(4) { width: 46%;  opacity: 0.32; }
+ 
+  /* Weekly work */
+  .work-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+ 
+  .work-list li {
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+ 
+  .work-list li:first-child { padding-top: 0; }
+  .work-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+ 
+  .work-list p { margin-bottom: 0.5rem; color: var(--muted); }
+ 
+  a {
+    color: var(--text);
+    text-decoration: underline;
+    text-decoration-color: var(--muted);
+    text-underline-offset: 0.25em;
+  }
+ 
+  a:hover { text-decoration-color: var(--text); }
+ 
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+ 
+  footer {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 0 1.5rem 3rem;
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+ 
+  @media (max-width: 480px) {
+    main { padding-top: 3rem; }
+    .project { padding: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Christian Chiang</h1>
+      <p class="bio">I'm a freshman in college who is exploring different ways to express myself. This portfolio consists of a few ways that I've done this.</p>
+    </header>
+ 
+    <section id="final-project">
+      <h2>Final Project</h2>
+      <div class="project">
+        <div class="layers" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <h3>Diorama</h3>
+        <p>A project which features a small diorama made from laser cut wood and a 3D model.</p>
+        <a href="https://github.com/cchia081/Final-Project-Respository">View the project</a>
+      </div>
+    </section>
+ 
+    <section id="weekly-work">
+      <h2>Weekly Work</h2>
+      <ul class="work-list">
+        <li>
+          <h3>Textile and Design</h3>
+          <p>A project about physical fabrication, including both laser cutting images onto wood and sewing.</p>
+          <a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-1-design-and-textil-cchia081/blob/main/IMG_1937.jpeg">View the project</a>
+        </li>
+        <li>
+          <h3>3D Modeling</h3>
+          <p>A project consisting of the introduction of Blender and 3D modeling software.</p>
+          <a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-3-3d-printing-cchia081">View the project</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+ 
+  <footer>
+    &copy; Christian Chiang
+  </footer>
+</body>
+</html>
